@@ -1,0 +1,4 @@
+interface:
+  display_name: "Process Session Optimizer"
+  short_description: "Review Codex session traces and draft efficiency instructions."
+  default_prompt: "Use this skill to review Codex session <session-id> in reverse chronological order and output concise token/time optimization instructions for future agents."
